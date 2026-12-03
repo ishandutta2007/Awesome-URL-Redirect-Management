@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-URL-Redirect-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-URL-Redirect-Management?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-URL-Redirect-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-URL-Redirect-Management?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -115,61 +115,61 @@ Thank you for exploring **Awesome-URL-Redirect-Management**! 🙏 If you find th
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern, memory-safe web server with automatic HTTPS by default and clean, two-line syntax for domain and path redirects.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native edge router and reverse proxy featuring dynamic redirect middlewares and automatic service discovery.
 
-- **[Kong](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native API gateway and ingress controller supporting programmable HTTP redirects, plugins, and dynamic routing.
 
-- **[Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager)** [![GitHub stars](https://img.shields.io/github/stars/NginxProxyManager/nginx-proxy-manager?style=social&color=white)](https://github.com/NginxProxyManager/nginx-proxy-manager/stargazers)  
+- **[Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/NginxProxyManager/nginx-proxy-manager?style=social&color=white)](https://github.com/NginxProxyManager/nginx-proxy-manager/stargazers)  
   Self-hosted web UI for managing NGINX proxy hosts, custom domain redirects, and free Let's Encrypt SSL certificates.
 
-- **[NGINX](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   High-performance web server and reverse proxy capable of handling massive volumes of 301/302 redirects, regex rewrites, and map-based routing.
 
-- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   Cloud-native L7 proxy and communication bus supporting advanced HTTP route redirection and service mesh traffic management.
 
-- **[Dub](https://github.com/dubinc/dub)** [![GitHub stars](https://img.shields.io/github/stars/dubinc/dub?style=social&color=white)](https://github.com/dubinc/dub/stargazers)  
+- **[Dub](https://github.com/dubinc/dub)** [![GitHub_Stars](https://img.shields.io/github/stars/dubinc/dub?style=social&color=white)](https://github.com/dubinc/dub/stargazers)  
   Open-source link management infrastructure for modern marketing teams with custom domains, geo-routing, and analytics.
 
-- **[YOURLS](https://github.com/YOURLS/YOURLS)** [![GitHub stars](https://img.shields.io/github/stars/YOURLS/YOURLS?style=social&color=white)](https://github.com/YOURLS/YOURLS/stargazers)  
+- **[YOURLS](https://github.com/YOURLS/YOURLS)** [![GitHub_Stars](https://img.shields.io/github/stars/YOURLS/YOURLS?style=social&color=white)](https://github.com/YOURLS/YOURLS/stargazers)  
   Classic, extensible PHP-based self-hosted URL shortener and redirect engine with a rich plugin ecosystem.
 
-- **[Kutt](https://github.com/thedevs-network/kutt)** [![GitHub stars](https://img.shields.io/github/stars/thedevs-network/kutt?style=social&color=white)](https://github.com/thedevs-network/kutt/stargazers)  
+- **[Kutt](https://github.com/thedevs-network/kutt)** [![GitHub_Stars](https://img.shields.io/github/stars/thedevs-network/kutt?style=social&color=white)](https://github.com/thedevs-network/kutt/stargazers)  
   Modern, self-hosted URL shortener supporting custom domains, password-protected redirects, and link expiration.
 
-- **[Sink](https://github.com/ccbikai/Sink)** [![GitHub stars](https://img.shields.io/github/stars/ccbikai/Sink?style=social&color=white)](https://github.com/ccbikai/Sink/stargazers)  
+- **[Sink](https://github.com/ccbikai/Sink)** [![GitHub_Stars](https://img.shields.io/github/stars/ccbikai/Sink?style=social&color=white)](https://github.com/ccbikai/Sink/stargazers)  
   Simple, speedy, serverless link shortener and redirector with analytics, built 100% on Cloudflare Workers.
 
-- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   High-availability TCP/HTTP load balancer and reverse proxy supporting high-speed map-file HTTP redirects.
 
-- **[Shlink](https://github.com/shlinkio/shlink)** [![GitHub stars](https://img.shields.io/github/stars/shlinkio/shlink?style=social&color=white)](https://github.com/shlinkio/shlink/stargazers)  
+- **[Shlink](https://github.com/shlinkio/shlink)** [![GitHub_Stars](https://img.shields.io/github/stars/shlinkio/shlink?style=social&color=white)](https://github.com/shlinkio/shlink/stargazers)  
   Self-hosted URL shortener and redirect manager offering a REST API, custom domains, QR codes, and visit analytics.
 
-- **[Apache HTTP Server (`mod_rewrite`)](https://github.com/apache/httpd)** [![GitHub stars](https://img.shields.io/github/stars/apache/httpd?style=social&color=white)](https://github.com/apache/httpd/stargazers)  
+- **[Apache HTTP Server (`mod_rewrite`)](https://github.com/apache/httpd)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/httpd?style=social&color=white)](https://github.com/apache/httpd/stargazers)  
   Classic web server supporting `.htaccess` and server-level regex URL redirection via `mod_rewrite`.
 
-- **[Safe Redirect Manager](https://github.com/10up/safe-redirect-manager)** [![GitHub stars](https://img.shields.io/github/stars/10up/safe-redirect-manager?style=social&color=white)](https://github.com/10up/safe-redirect-manager/stargazers)  
+- **[Safe Redirect Manager](https://github.com/10up/safe-redirect-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/10up/safe-redirect-manager?style=social&color=white)](https://github.com/10up/safe-redirect-manager/stargazers)  
   Enterprise-grade open-source WordPress plugin for safely managing HTTP 301/302 redirects and regex rules at scale.
 
-- **[Redir (changkun/redir)](https://github.com/changkun/redir)** [![GitHub stars](https://img.shields.io/github/stars/changkun/redir?style=social&color=white)](https://github.com/changkun/redir/stargazers)  
+- **[Redir (changkun/redir)](https://github.com/changkun/redir)** [![GitHub_Stars](https://img.shields.io/github/stars/changkun/redir?style=social&color=white)](https://github.com/changkun/redir/stargazers)  
   Full-featured, self-hosted URL shortener and redirector written in Go with vanity URL and GDPR consent support.
 
-- **[Traefik Route Manager](https://github.com/jae-jae/traefik-route-manager)** [![GitHub stars](https://img.shields.io/github/stars/jae-jae/traefik-route-manager?style=social&color=white)](https://github.com/jae-jae/traefik-route-manager/stargazers)  
+- **[Traefik Route Manager](https://github.com/jae-jae/traefik-route-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/jae-jae/traefik-route-manager?style=social&color=white)](https://github.com/jae-jae/traefik-route-manager/stargazers)  
   Lightweight, database-free web UI for managing Traefik file-provider routes, HTTPS toggles, and HTTP-to-HTTPS redirects.
 
-- **[CaddyManager](https://github.com/rhad00/CaddyManager)** [![GitHub stars](https://img.shields.io/github/stars/rhad00/CaddyManager?style=social&color=white)](https://github.com/rhad00/CaddyManager/stargazers)  
+- **[CaddyManager](https://github.com/rhad00/CaddyManager)** [![GitHub_Stars](https://img.shields.io/github/stars/rhad00/CaddyManager?style=social&color=white)](https://github.com/rhad00/CaddyManager/stargazers)  
   Open-source web UI and REST API backend built on Caddy Server with Docker auto-discovery and GitOps config versioning.
 
-- **[Simple Redirect Manager](https://github.com/selvasudar/simple-redirect-manager)** [![GitHub stars](https://img.shields.io/github/stars/selvasudar/simple-redirect-manager?style=social&color=white)](https://github.com/selvasudar/simple-redirect-manager/stargazers)  
+- **[Simple Redirect Manager](https://github.com/selvasudar/simple-redirect-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/selvasudar/simple-redirect-manager?style=social&color=white)](https://github.com/selvasudar/simple-redirect-manager/stargazers)  
   Lightweight open-source WordPress redirect manager supporting 301, 302, 303, 307, and 308 HTTP status codes.
 
-- **[URL Management (fernandoglatz/url-management)](https://github.com/fernandoglatz/url-management)** [![GitHub stars](https://img.shields.io/github/stars/fernandoglatz/url-management?style=social&color=white)](https://github.com/fernandoglatz/url-management/stargazers)  
+- **[URL Management (fernandoglatz/url-management)](https://github.com/fernandoglatz/url-management)** [![GitHub_Stars](https://img.shields.io/github/stars/fernandoglatz/url-management?style=social&color=white)](https://github.com/fernandoglatz/url-management/stargazers)  
   Go-based redirect service supporting transparent reverse proxying, HTTP 307 redirects, and DNS-based hostname routing.
 
 ### ✨ Additional Strong Open-Source Options
