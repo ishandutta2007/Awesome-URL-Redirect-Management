@@ -1,7 +1,7 @@
 # Awesome-URL-Redirect-Management
 # Awesome-URL-Redirect-Management
 
-# Top URL Redirect Management Tools Ecosystem
+## Top URL Redirect Management Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on HTTP Redirection, Edge Routing, Branded Short Links & Reverse Proxy Management*  
